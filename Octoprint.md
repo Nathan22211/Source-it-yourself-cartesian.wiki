@@ -49,3 +49,5 @@ make sure to change the `--window-size` param to your screen size. without this,
 
 6: attach your display and reboot. This should bring up your octoprint menu when done. Mind you, you may have to attach a small keyboard to log in and/or input values
 
+[Source](https://sylvaindurand.org/launch-chromium-in-kiosk-mode/)
+
