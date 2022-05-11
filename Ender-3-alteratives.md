@@ -1,6 +1,6 @@
 My requirements for the alternative lineup are the following
 1. Shoot for around or under $400 USD, as that's around the price of the ender 3 lineup's most expensive one, the S1.
-2. Have a bed size of around 235x235 or greater, can shoot slightly smaller but no more than under 220x220.
+2. Have a bed size of around 235x235 or greater, can shoot slightly smaller but no more than under 200x200.
 3. Has to be cartesian (the bed moves on the Y basically)
 
 baselines (for reference)
@@ -19,9 +19,10 @@ Alternitives
 |Voxelab Aquila X2|239|[Amazon](https://www.amazon.com/Voxelab-Removable-Printing-Function-8-66x8-66x9-84in/dp/B08SPXYND4/ref=sr_1_32_sspa?crid=13QSKYD2H7PNB&keywords=ender%2B3%2B3d%2Bprinter%2Bclone&qid=1651313828&sprefix=ender%2B3%2B3d%2Bprinter%2Bclone%2Caps%2C100&sr=8-32-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExME9XM004STRUNDIyJmVuY3J5cHRlZElkPUEwMDkyNTQ5MkpGTVpLUFJVS0MyTiZlbmNyeXB0ZWRBZElkPUEwNDM3NTIxMVlYVkE2OUVIUzBTTSZ3aWRnZXROYW1lPXNwX2J0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU&th=1)|220x220x250|Carbon coated glass bed, power loss recovery, upgraded extruder|better extruder than the Aquila 01, same repuable company|H32 chip again, similar story with the clips|
 |Voxelab Aquila S2|300|[Amazon](https://www.amazon.com/Voxelab-Removable-Printing-Function-8-66x8-66x9-84in/dp/B09MDY4Q5B/ref=sr_1_32_sspa?crid=13QSKYD2H7PNB&keywords=ender%2B3%2B3d%2Bprinter%2Bclone&qid=1651313828&sprefix=ender%2B3%2B3d%2Bprinter%2Bclone%2Caps%2C100&sr=8-32-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExME9XM004STRUNDIyJmVuY3J5cHRlZElkPUEwMDkyNTQ5MkpGTVpLUFJVS0MyTiZlbmNyeXB0ZWRBZElkPUEwNDM3NTIxMVlYVkE2OUVIUzBTTSZ3aWRnZXROYW1lPXNwX2J0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU&th=1)|220x220x240|PEI flexible bed, Direct Drive Extruder, high temp hotend, power loss recovery|can do stuff like nylon out of the box|Supposidly uses proprietary nozzles (not MK8s or V6s), H32 chip|
 |BIQU B1|280|[Amazon](https://www.amazon.com/BIQU-Motherboard-Detection-Printing-Beginners/dp/B08PDFZ7C8/ref=sr_1_2_sspa?keywords=ender%2B3%2B3d%2Bprinter%2Bclone&qid=1651315784&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyWFRNTEQ4RURQSEE3JmVuY3J5cHRlZElkPUEwNDE1NDE0M0hGWTA2MFNKS0xDMyZlbmNyeXB0ZWRBZElkPUEwMjEwMzk5MlhBUFU3NThNV0RYWiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)|235x235x270|power loss recovery, Meanwell PSU, foldable gantry, touch screen GUI|Repuable PSU|none|
+|Anycubic Mega S|260|[Amazon](https://www.amazon.com/ANYCUBIC-Mega-S-Extruder-Suspended-Filament/dp/B07J9QGP7S/ref=sr_1_3?crid=2W9PFBTTW45JK&keywords=anycubic%2Bmega%2BS&qid=1652233502&sprefix=anycubic%2Bmega%2Bs%2Caps%2C240&sr=8-3&th=1)|210x210x205|power loss recovery, titan extruder, touchscreen display, textures glass bed|stronger extruder out of the box|smaller print area than most|
+|Longer Lk5 pro|370|[Amazon](https://www.amazon.com/Longer-300x300x400mm-Tempered-Platform-Printing/dp/B08JPFK2JB/ref=sr_1_3?crid=12BULPMO7P0XF&keywords=longer%2Blk5%2Bpro&qid=1652234038&sprefix=longer%2Blk5%2Bpro%2Caps%2C129&sr=8-3&th=1)|300x300x400|power loss recovery, textured glass bed, touch screen display|larger print size|May be harder to lever with larger print size|
 
 TODO:
-Anycubic Mega S
 Anycubic Kobra
 Longer Lk5 Pro
 ANYCUBIC mega Pro
