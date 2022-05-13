@@ -18,4 +18,5 @@ Here's some notable ones. Some are printed, others are bought from companies.
 |NSTT (Not so Tiny Titan)|Paciente8159|[Thingiverse](https://www.thingiverse.com/thing:2090259)|geared ratio|A more compact version of E3D's titan. Tip from maker from 2017, "Print body A + idler A (no extra bearing needed) or body B + idler B (if using the 625 bearing and the stepper shaft has the idler shaft as well.) About the spacers you need to print both A+B according to the type of bearing your using (625 or 688)."|
 |Itty bitty belted extruder|clough42 (nema 14), buffcled (nema 17)|[Thingiverse](https://www.thingiverse.com/thing:389105), [Nema17 version](https://www.thingiverse.com/thing:1445337)|belt|both have supports built into the model, but your printer needs to be able to bridge at least 17mm.|
 |superfly|mustcode|[Thingiverse](https://www.thingiverse.com/thing:4841682)|geared ratio|basically a tinier BMG|
+|Orbiter|lorinczroby|[Thingiverse](https://www.thingiverse.com/thing:5168611)|geared ratio|version 1.0 and 1.5 have printable files, v2.0 is meant to be bought from LDO motors. This links to V 2.0. You might be able to extract the printable parts from the step file|
 
