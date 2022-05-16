@@ -19,4 +19,5 @@ Here's some notable ones. Some are printed, others are bought from companies.
 |Itty bitty belted extruder|clough42 (nema 14), buffcled (nema 17)|[Thingiverse](https://www.thingiverse.com/thing:389105), [Nema17 version](https://www.thingiverse.com/thing:1445337)|belt|both have supports built into the model, but your printer needs to be able to bridge at least 17mm.|
 |superfly|mustcode|[Thingiverse](https://www.thingiverse.com/thing:4841682)|geared ratio|basically a tinier BMG|
 |Orbiter|lorinczroby|[Thingiverse](https://www.thingiverse.com/thing:5168611)|geared ratio|version 1.0 and 1.5 have printable files, v2.0 is meant to be bought from LDO motors. This links to V 2.0. You might be able to extract the printable parts from the step file|
+|Sherpa series|Annex Engineering|[Heavy](https://github.com/Annex-Engineering/Sherpa_Heavy-Extruder), [Mini](https://github.com/Annex-Engineering/Sherpa_Mini-Extruder), [Micro](https://github.com/Annex-Engineering/Sherpa_Micro-Extruder)|geared ratio|All of them look similar, but the mini is the most popular.|
 
